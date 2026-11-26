@@ -830,9 +830,9 @@ footer{text-align:center;color:var(--muted-2);font-size:11px;margin-top:26px;lin
 /* ====== BASE DE DADOS ====== */
 let DB = {
  "meta": {
-  "atualizadoEm": "18/11/2026",
-  "fonte": "Planilha SEMANAL (18/11) + Resumo de Citações + Resumo de Bloqueios",
-  "semanaAnterior": "11/11/2026"
+  "atualizadoEm": "26/11/2026",
+  "fonte": "Planilha SEMANAL (26/11) + Resumo de Citações + Resumo de Bloqueios",
+  "semanaAnterior": "18/11/2026"
  },
  "bancario": [
   {
@@ -1089,7 +1089,7 @@ let DB = {
    "ref": null,
    "ajuizamento": "13/04/2026",
    "ccb": "CCB nº 17.221.947 — Capital de Giro Aval de R$ 370.000,00, em 53 parcelas (última 01/02/2030). Inadimplentes desde a 2ª parcela.",
-   "andamento": "20/08/2026 — Banco Bradesco requereu o BLOQUEIO de ativos financeiros da Adriane Vespa até o limite do débito e o reconhecimento da citação da Corn Food como válida (os sócios não assinaram o recebimento da carta).",
+   "andamento": "18/11/2026 — O Juiz DETERMINOU a expedição de bloqueio de valores (SISBAJUD) em face de Adriane Vespa Alves, até o limite do débito (R$ 475.293,37). (20/08 — o Bradesco havia requerido esse bloqueio e o reconhecimento da citação da Corn Food como válida.)",
    "partes": [
     {
      "nome": "CORN FOOD COMÉRCIO DE ALIMENTOS LTDA",
@@ -1105,7 +1105,16 @@ let DB = {
      "status": "citado",
      "data": "01/06/2026"
     }
-   ]
+   ],
+   "penhora": {
+    "estado": "deferida",
+    "limite": 475293.37,
+    "data": "18/11/2026",
+    "partes": "Adriane Vespa Alves"
+   },
+   "chg": {
+    "andamentoAtualizado": true
+   }
   },
   {
    "numero": "0034070-72.2026.8.16.0014",
@@ -1133,9 +1142,7 @@ let DB = {
      "data": "05/10/2026"
     }
    ],
-   "chg": {
-    "andamentoAtualizado": true
-   }
+   "chg": {}
   },
   {
    "numero": "4080317-97.2026.8.26.0100",
@@ -1256,9 +1263,7 @@ let DB = {
     "nota": "Ordem de bloqueio em nome da Serbase (limite = dívida). O detalhamento do valor efetivamente retido já foi apresentado (12/11), mas está em segredo de justiça — o grupo ainda não teve acesso.",
     "estado": "ordem"
    },
-   "chg": {
-    "andamentoAtualizado": true
-   }
+   "chg": {}
   },
   {
    "numero": "0037389-48.2026.8.16.0014",
@@ -1582,7 +1587,7 @@ let DB = {
    "ref": null,
    "ajuizamento": "28/07/2026",
    "ccb": "Execução de Título Extrajudicial (CCB) — Banco Santander.",
-   "andamento": "27/10/2026 — Expedido o bloqueio de valores via SISBAJUD até o limite da dívida (R$ 2.643.696,55); o processo aguarda o mandado de penhora, avaliação, remoção e venda antecipada do veículo Jeep Compass. 10/11/2026 — Uma nova tentativa de citação de Alexandre José Martins retornou NEGATIVA (ele já consta citado desde 08/09; o bloqueio e o mandado do Jeep seguem em curso).",
+   "andamento": "19/11/2026 — Informado o BLOQUEIO EFETIVO de valores no total de R$ 17.284,74 (SISBAJUD executado; a ordem era de até R$ 2.643.696,55). O detalhamento por conta/executado está em segredo de justiça, sem acesso. O processo segue aguardando o mandado de penhora, avaliação, remoção e venda antecipada do Jeep Compass.",
    "partes": [
     {
      "nome": "BIG FOME LANCHES LTDA",
@@ -1631,13 +1636,13 @@ let DB = {
     "desc": "Jeep Compass Sport TF 2.3 5P Flex, cinza, 2021/2022",
     "placa": "RHM3A23",
     "renavam": "01278754064",
-    "status": "Bloqueio de valores já disparado (SISBAJUD, 27/10). Agora o processo aguarda a expedição do mandado de penhora, avaliação, remoção e venda antecipada do veículo — passou a haver risco concreto de perda do carro."
+    "status": "Bloqueio de valores já executado (R$ 17.284,74 retidos em 19/11). O processo aguarda a expedição do mandado de penhora, avaliação, remoção e venda antecipada do veículo — risco concreto de perda do carro."
    },
    "bloqueio": {
-    "total": 2643696.55,
+    "total": 17284.74,
     "semDetalhe": true,
-    "estado": "ordem",
-    "nota": "Ordem de bloqueio via SISBAJUD expedida em 27/10 até o limite da dívida (R$ 2.643.696,55). O quanto foi de fato retido só será conhecido no detalhamento."
+    "estado": "confirmado",
+    "nota": "SISBAJUD executado: R$ 17.284,74 efetivamente bloqueado/informado em 19/11 (a ordem era de até R$ 2.643.696,55 — o restante não foi encontrado nas contas). O detalhamento por conta/executado está em segredo de justiça, sem acesso."
    },
    "chg": {
     "andamentoAtualizado": true
@@ -2204,25 +2209,18 @@ let DB = {
  ],
  "mudancas": [
   {
-   "tipo": "andamento",
-   "processo": "0034070-72.2026.8.16.0014",
-   "banco": "Bradesco",
-   "texto": "Banco pediu a continuação dos bloqueios contra Omar Aparecido",
-   "detalhe": "12/11/2026 — Omar (citado em 05/10) pode sofrer bloqueio de valores. A citação da Corn Food voltou a retornar negativa (09/11). Dívida: R$ 717.356,01."
-  },
-  {
    "tipo": "bloqueio",
-   "processo": "4080333-51.2026.8.26.0100",
-   "banco": "Safra",
-   "texto": "Detalhamento do bloqueio da Serbase foi apresentado — mas está em segredo de justiça",
-   "detalhe": "12/11/2026 — Já existe o detalhamento do quanto foi bloqueado (ordem de R$ 1.987.877,41), porém o documento está sob sigilo e o grupo ainda não teve acesso ao valor efetivamente retido."
-  },
-  {
-   "tipo": "citacao",
    "processo": "0049142-02.2026.8.16.0014",
    "banco": "Santander",
-   "texto": "Nova tentativa de citação do Alexandre retornou negativa",
-   "detalhe": "10/11/2026 — Alexandre já consta citado desde 08/09; esta era uma re-tentativa. O bloqueio SISBAJUD (R$ 2.643.696,55) e o mandado de remoção do Jeep Compass seguem em curso."
+   "texto": "Bloqueio efetivo de R$ 17.284,74 (SISBAJUD executado no processo do Jeep)",
+   "detalhe": "19/11/2026 — Valor efetivamente retido nas contas (a ordem era de até R$ 2.643.696,55). O detalhamento por conta está em segredo de justiça. Com isso, o retido de fato do grupo sobe para R$ 49.223,95. O mandado de remoção do Jeep segue em curso."
+  },
+  {
+   "tipo": "ativo",
+   "processo": "0024667-79.2026.8.16.0014",
+   "banco": "Bradesco",
+   "texto": "Juiz determinou bloqueio de valores contra Adriane Vespa",
+   "detalhe": "18/11/2026 — Bloqueio (SISBAJUD) deferido em face de Adriane Vespa até o limite do débito (R$ 475.293,37). Ainda não disparado — entra como penhora deferida."
   }
  ],
  "historico": [
@@ -2279,6 +2277,11 @@ let DB = {
   {
    "data": "18/11",
    "retido": 31939.21,
+   "citados": 16
+  },
+  {
+   "data": "26/11",
+   "retido": 49223.95,
    "citados": 16
   }
  ],
