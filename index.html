@@ -830,9 +830,9 @@ footer{text-align:center;color:var(--muted-2);font-size:11px;margin-top:26px;lin
 /* ====== BASE DE DADOS ====== */
 let DB = {
  "meta": {
-  "atualizadoEm": "26/11/2026",
-  "fonte": "Planilha SEMANAL (26/11) + Resumo de Citações + Resumo de Bloqueios",
-  "semanaAnterior": "18/11/2026"
+  "atualizadoEm": "03/12/2026",
+  "fonte": "Planilha SEMANAL (03/12) + Resumo de Citações + Resumo de Bloqueios",
+  "semanaAnterior": "26/11/2026"
  },
  "bancario": [
   {
@@ -1112,9 +1112,7 @@ let DB = {
     "data": "18/11/2026",
     "partes": "Adriane Vespa Alves"
    },
-   "chg": {
-    "andamentoAtualizado": true
-   }
+   "chg": {}
   },
   {
    "numero": "0034070-72.2026.8.16.0014",
@@ -1233,7 +1231,7 @@ let DB = {
    "ref": null,
    "ajuizamento": "11/05/2026",
    "ccb": "CCB nº 005388936 — R$ 2.200.000,00. Inadimplentes desde 09/03/2026.",
-   "andamento": "12/11/2026 — Foi apresentado o DETALHAMENTO do bloqueio de valores já realizado, mas o grupo segue SEM ACESSO porque o documento está em segredo de justiça. Ordem no valor de R$ 1.987.877,41 (Serbase). (16/10 — credor atualizou o débito para R$ 2.053.914,14; a capa ainda registra R$ 1.708.113,28. Serbase citada em 22/06; Gecionil e Raphael negativas.)",
+   "andamento": "24/11/2026 — Informado pelo Banco que o bloqueio de valores foi de R$ 5.198,48 no total (R$ 5.149,70 da Serbase e R$ 48,78 do Raphael). A ordem era de até R$ 1.987.877,41; o detalhamento por conta está em sigilo. (16/10 — credor atualizou o débito para R$ 2.053.914,14.)",
    "partes": [
     {
      "nome": "SERBASE FOOD COM. ATACADISTA DE ALIMENTOS LTDA",
@@ -1258,12 +1256,26 @@ let DB = {
     }
    ],
    "bloqueio": {
-    "total": 1987877.41,
-    "semDetalhe": true,
-    "nota": "Ordem de bloqueio em nome da Serbase (limite = dívida). O detalhamento do valor efetivamente retido já foi apresentado (12/11), mas está em segredo de justiça — o grupo ainda não teve acesso.",
-    "estado": "ordem"
+    "total": 5198.48,
+    "detalhado": true,
+    "estado": "confirmado",
+    "partes": [
+     {
+      "parte": "Serbase Food",
+      "valor": 5149.7,
+      "bancos": []
+     },
+     {
+      "parte": "Raphael Palma",
+      "valor": 48.78,
+      "bancos": []
+     }
+    ],
+    "nota": "Bloqueio SISBAJUD executado: R$ 5.198,48 efetivamente retidos (24/11) — Serbase R$ 5.149,70 e Raphael R$ 48,78. A ordem era de até R$ 1.987.877,41; o detalhamento por conta está em sigilo."
    },
-   "chg": {}
+   "chg": {
+    "andamentoAtualizado": true
+   }
   },
   {
    "numero": "0037389-48.2026.8.16.0014",
@@ -1343,13 +1355,13 @@ let DB = {
   {
    "numero": "0038855-77.2026.8.16.0014",
    "banco": "Bradesco",
-   "valor": 705604.56,
+   "valor": 835116.35,
    "tipo": "Execução",
    "segredo": false,
    "ref": null,
    "ajuizamento": "09/06/2026",
    "ccb": "CCB nº 17.270.236 — Capital de Giro (Aval) de R$ 543.400,00, em 48 parcelas (última 15/10/2029). Inadimplentes desde 15/12/2025.",
-   "andamento": "28/10/2026 — Retornada citação POSITIVA de Alexandre José Martins. Abre prazo de 3 dias úteis para pagamento voluntário; não pago, o banco pode pedir bloqueio/penhora. Big Fome já havia sido citada em 27/07.",
+   "andamento": "23/11/2026 — Requerido e DEFERIDO o bloqueio de valores via SISBAJUD em nome dos executados, até o limite ATUALIZADO do débito (R$ 835.116,35). Alexandre citado em 28/10; Big Fome em 27/07. Bloqueio deferido, ainda não disparado.",
    "partes": [
     {
      "nome": "BIG FOME LANCHES LTDA",
@@ -1366,7 +1378,15 @@ let DB = {
      "data": "28/10/2026"
     }
    ],
-   "chg": {}
+   "chg": {
+    "andamentoAtualizado": true
+   },
+   "penhora": {
+    "estado": "deferida",
+    "limite": 835116.35,
+    "data": "23/11/2026",
+    "partes": "Alexandre José e Big Fome"
+   }
   },
   {
    "numero": "4018526-30.2026.8.26.0003",
@@ -1478,7 +1498,7 @@ let DB = {
    "ref": null,
    "ajuizamento": "11/05/2026",
    "ccb": "CCB nº 8492378.",
-   "andamento": "23/09/2026 — Banco requereu a penhora de valores da Corn Food. Dívida atualizada para R$ 14.982,31.",
+   "andamento": "25/11/2026 — O Banco requereu NOVAMENTE o bloqueio de valores da Corn Food e do Omar Aparecido e, além disso, a PENHORA DO IMÓVEL de matrícula 59.257 do 2º CRI de Londrina/PR. Omar está citado. Dívida: R$ 14.982,31. (23/09 — requerida a penhora de valores da Corn Food.)",
    "partes": [
     {
      "nome": "CORN FOOD COMÉRCIO DE ALIMENTOS LTDA",
@@ -1498,8 +1518,17 @@ let DB = {
    "penhora": {
     "estado": "requerida",
     "limite": 14982.31,
-    "data": "23/09/2026",
-    "partes": "Corn Food"
+    "data": "25/11/2026",
+    "partes": "Corn Food e Omar Aparecido — inclui pedido de PENHORA DE IMÓVEL"
+   },
+   "imovel": {
+    "matricula": "59.257",
+    "cri": "2º CRI de Londrina/PR",
+    "vinculado": "Omar Aparecido Alves (citado) e Corn Food",
+    "status": "Penhora do imóvel REQUERIDA pelo banco em 25/11/2026 — pendente de decisão do juiz."
+   },
+   "chg": {
+    "andamentoAtualizado": true
    }
   },
   {
@@ -1644,9 +1673,7 @@ let DB = {
     "estado": "confirmado",
     "nota": "SISBAJUD executado: R$ 17.284,74 efetivamente bloqueado/informado em 19/11 (a ordem era de até R$ 2.643.696,55 — o restante não foi encontrado nas contas). O detalhamento por conta/executado está em segredo de justiça, sem acesso."
    },
-   "chg": {
-    "andamentoAtualizado": true
-   }
+   "chg": {}
   },
   {
    "numero": "0051098-53.2026.8.16.0014",
@@ -2047,7 +2074,7 @@ let DB = {
    "cdas": "90 4 0800 0349-43; 90 4 1200 2153-68; 90 6 1000 0538-81",
    "tributo": "Simples Nacional",
    "adv": "-",
-   "andamento": "Confirmada intimação eletrônica sobre a complementação da penhora em 30 dias.",
+   "andamento": "20/11/2026 — Juntada certidão confirmando o LEVANTAMENTO TOTAL do valor realizado em conta judicial (levantamento efetivado em 18/11) — ou seja, o valor penhorado foi transferido à União.",
    "dataMov": "24/05/2026",
    "fase": "Atos constritivos",
    "valor": 70679.68,
@@ -2209,18 +2236,32 @@ let DB = {
  ],
  "mudancas": [
   {
+   "tipo": "imovel",
+   "processo": "4080117-90.2026.8.26.0100",
+   "banco": "Safra",
+   "texto": "Banco pediu a PENHORA DO IMÓVEL vinculado ao Omar (matrícula 59.257, 2º CRI Londrina)",
+   "detalhe": "25/11/2026 — Além de pedir de novo o bloqueio de valores da Corn Food e do Omar Aparecido (citado), o banco requereu a penhora do imóvel de matrícula 59.257 do 2º CRI de Londrina/PR. Ainda pendente de decisão do juiz. Processo em segredo de justiça, dívida de R$ 14.982,31."
+  },
+  {
    "tipo": "bloqueio",
-   "processo": "0049142-02.2026.8.16.0014",
-   "banco": "Santander",
-   "texto": "Bloqueio efetivo de R$ 17.284,74 (SISBAJUD executado no processo do Jeep)",
-   "detalhe": "19/11/2026 — Valor efetivamente retido nas contas (a ordem era de até R$ 2.643.696,55). O detalhamento por conta está em segredo de justiça. Com isso, o retido de fato do grupo sobe para R$ 49.223,95. O mandado de remoção do Jeep segue em curso."
+   "processo": "4080333-51.2026.8.26.0100",
+   "banco": "Safra",
+   "texto": "Bloqueio do Safra executado — R$ 5.198,48 efetivamente retidos",
+   "detalhe": "24/11/2026 — Serbase R$ 5.149,70 e Raphael R$ 48,78. A ordem era de até R$ 1.987.877,41 (só esse valor foi encontrado). Com isso, o retido de fato sobe para R$ 54.422,43 e não há mais \"ordem a confirmar\"."
   },
   {
    "tipo": "ativo",
-   "processo": "0024667-79.2026.8.16.0014",
+   "processo": "0038855-77.2026.8.16.0014",
    "banco": "Bradesco",
-   "texto": "Juiz determinou bloqueio de valores contra Adriane Vespa",
-   "detalhe": "18/11/2026 — Bloqueio (SISBAJUD) deferido em face de Adriane Vespa até o limite do débito (R$ 475.293,37). Ainda não disparado — entra como penhora deferida."
+   "texto": "Dívida atualizada para R$ 835.116,35 e bloqueio SISBAJUD deferido",
+   "detalhe": "23/11/2026 — O débito foi atualizado (era R$ 705.604,56) e o Juiz deferiu o bloqueio de valores via SISBAJUD até esse limite. Ainda não disparado — entra como penhora deferida."
+  },
+  {
+   "tipo": "andamento",
+   "processo": "5009036-58.2012.4.04.7001",
+   "banco": "Fiscal · Serbase",
+   "texto": "Execução fiscal — levantamento total do valor penhorado (foi para a União)",
+   "detalhe": "20/11/2026 — Certidão confirma que o valor que estava penhorado em conta judicial foi levantado (transferido ao credor) em 18/11."
   }
  ],
  "historico": [
@@ -2282,6 +2323,11 @@ let DB = {
   {
    "data": "26/11",
    "retido": 49223.95,
+   "citados": 16
+  },
+  {
+   "data": "03/12",
+   "retido": 54422.43,
    "citados": 16
   }
  ],
@@ -2665,9 +2711,14 @@ function procCard(p,idx){
       const v=p.veiculo;
       veicHtml=`<div class="veic-box"><div class="vt">🚗 Penhora de veículo</div><div class="vd">${esc(v.desc)}</div><div class="vm">Placa ${esc(v.placa)} · RENAVAM ${esc(v.renavam)}</div><div class="vm" style="color:var(--muted);margin-top:4px">${esc(v.status)}</div></div>`;
     }
+    let imovelHtml='';
+    if(p.imovel){
+      const im=p.imovel;
+      imovelHtml=`<div class="veic-box" style="border-color:#C9A227;background:#FBF7E8"><div class="vt">🏠 Penhora de imóvel</div><div class="vd">Matrícula ${esc(im.matricula)} — ${esc(im.cri)}</div><div class="vm">Vinculado a: ${esc(im.vinculado)}</div><div class="vm" style="color:var(--muted);margin-top:4px">${esc(im.status)}</div></div>`;
+    }
     body=`
-      ${bloqHtml}${veicHtml}
-      <div class="sec-lbl" style="margin-top:${bloqHtml||veicHtml?'14px':'0'}">Partes & citação</div>
+      ${bloqHtml}${veicHtml}${imovelHtml}
+      <div class="sec-lbl" style="margin-top:${bloqHtml||veicHtml||imovelHtml?'14px':'0'}">Partes & citação</div>
       ${grp(pj,'Pessoa Jurídica','🏢')}${grp(pf,'Pessoa Física','👤')}
       <div class="sec-lbl" style="margin-top:14px">Situação</div>
       <div class="info-block"><div class="ib ${andClass}"><span class="h">Último andamento${updated?'<span class="upd-inline">• atualizado</span>':''}</span>${esc(p.andamento)}</div></div>
@@ -2685,6 +2736,7 @@ function procCard(p,idx){
           ${p.chg&&p.chg.novoProcesso?'<span class="upd-tag">🆕 Novo</span>':(p.chg&&p.chg.andamentoAtualizado?'<span class="upd-tag">🔔 Atualizado</span>':'')}
           ${p.bloqueio?'<span class="bloq-tag">💰 Bloqueado</span>':''}
           ${p.veiculo?'<span class="veic-tag">🚗 Veículo</span>':''}
+          ${p.imovel?'<span class="veic-tag" style="background:#FBF7E8;color:#8A6D1A">🏠 Imóvel</span>':''}
         </div>
         <div class="pnum">${esc(p.numero)}</div>
         ${isAgr&&p.ref?`<div class="pref">↳ recurso ref. ${esc(p.ref)}</div>`:''}
@@ -3034,6 +3086,8 @@ function buildWhatsApp(){
   }
   if(requ.length){ t+='🕐 *Penhora requerida* (pendente de decisão): '+requ.map(p=>p.banco).join(', ')+'\n\n'; }
   if(veics.length){ veics.forEach(p=>{ t+='🚗 *Veículo em risco:* '+p.veiculo.desc+' (placa '+p.veiculo.placa+') — _'+p.banco+'. '+(p.veiculo.status||'pendente')+'_\n'; }); t+='\n'; }
+  const imoveis=DB.bancario.filter(p=>p.imovel);
+  if(imoveis.length){ imoveis.forEach(p=>{ const im=p.imovel; t+='🏠 *Imóvel em risco:* matrícula '+im.matricula+' ('+im.cri+') — _'+p.banco+' · processo '+p.numero.split('.')[0]+'. Vinculado a '+im.vinculado+'. '+(im.status||'pendente')+'_\n'; }); t+='\n'; }
 
   t+='━━━━━ 🧾 *FISCAL — RECEITA* ━━━━━\n\n';
   t+='🚦 *Semáforo — fase / risco*\n';
@@ -3080,7 +3134,7 @@ function renderNovidades(){
     return;
   }
   document.getElementById('novidSub').textContent='O que mudou desde '+semAnt;
-  const ic={citacao:'✅',ativo:'⚖️',valor:'💲',bloqueio:'💰',veiculo:'🚗',reversao:'🔄',novo_processo:'🆕',nova_fiscal:'🧾',andamento:'📝'};
+  const ic={citacao:'✅',ativo:'⚖️',valor:'💲',bloqueio:'💰',veiculo:'🚗',imovel:'🏠',reversao:'🔄',novo_processo:'🆕',nova_fiscal:'🧾',andamento:'📝'};
   const icAtivo=m=> m.subtipo==='constricao'?'⚖️':'🏠';
   document.getElementById('novidBody').innerHTML = list.map(m=>{
     const icon = m.tipo==='ativo'? icAtivo(m) : (ic[m.tipo]||'•');
